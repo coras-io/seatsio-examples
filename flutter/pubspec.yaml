@@ -1,0 +1,17 @@
+name: coras_seatsio_flutter_example
+description: Minimal Coras + seats.io seat map example.
+publish_to: "none"
+version: 0.0.1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  seatsio: ^0.4.0
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true
